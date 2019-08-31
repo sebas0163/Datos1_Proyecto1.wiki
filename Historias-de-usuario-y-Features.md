@@ -6,4 +6,15 @@
 5. Yo como usuario deseo calcular la tabla de verdad del circuito creado.
 6. Yo como usuario deseo guardar (modular) un circuito guardado por mí.
 7. Yo como usuario quiero que cada linea de conexión tome un color aleatorio. 
-6. Yo como usuario deseo editar un circuito ya creado por mí.
+8. Yo como usuario deseo editar un circuito ya creado por mí.
+9. Yo como usuario quiero que el circuito a diseñar sea ordenado. 
+10. Yo como usuario quiero que se visualice la tabla de verdad. 
+***
+# Features
+### Interacción con la interfaz
+1,7,9,10
+### Conexiones de las compuertas 
+2,3,4,5
+### Guardar información de las compuertas
+6,8
+
