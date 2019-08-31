@@ -12,9 +12,9 @@
 ***
 # Features
 ### Interacción con la interfaz
-1,7,9,10
+1, 7, 9, 10
 ### Conexiones de las compuertas 
-2,3,4,5
+2, 3, 4, 5
 ### Guardar información de las compuertas
-6,8
+6, 8
 
