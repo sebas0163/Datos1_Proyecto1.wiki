@@ -9,6 +9,7 @@
 8. Yo como usuario deseo editar un circuito ya creado por mí.
 9. Yo como usuario quiero que el circuito a diseñar sea ordenado. 
 10. Yo como usuario quiero que se visualice la tabla de verdad. 
+11. Yo como usuario quiero tener diversas compuertas para operar.
 ***
 # Features
 ### Interacción con la interfaz
