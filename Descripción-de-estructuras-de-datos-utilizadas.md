@@ -2,8 +2,6 @@
 
 En su totalidad, el proyecto, fue realizado con listas simplemente enlazadas. Estas, al ser genéricas, permitieron almacenar gran diversidad de datos que fueron útiles para el funcionamiento de la aplicación.
 
-Para comenzar, la lista está compuesta por nodos que contienen dos posiciones de memoria, la primera guarda el dato que se agregó a la lista y la otra se encarga en apuntar al siguiente nodo o a null. Una de las funciones principales de esta estructura de datos es el almacenar las compuertas que se van utilizando para la creación de un nuevo circuito. Todas las compuerta añadidas se les asigna un numero de posición que no cambia a no ser de que se elimine una compuerta de la misma (posterior se retomará este punto).
-
 La lista implementada posee varios métodos que permite interactuar de manera fluida con los datos, entre ellos tenemos:
 
 * Añadir un elemento a la lista: permite crear un nodo que contenga el valor que se desea agregar a al lista y enlazarlo al ya existente.
