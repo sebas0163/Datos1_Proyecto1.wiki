@@ -29,3 +29,11 @@ Retomando la idea de la actualización de la lista de valores, se definen condic
 Volviendo al calculo de la tabla por cada entrada se le asignará un valor específico de la lista de valores y también simultáneamente se crea una nueva lista que va agregando los valores de las entradas, todo esto mediante un ciclo que se cumple cuando las entradas ya han sido asignadas. En cuanto el ciclo es terminado se opera de nuevo el circuito con las nuevas entradas y la  nueva lista se envía a una nueva función que añade a esa lista las salidas del circuito.
 
 Terminado este proceso la nueva lista se añade a otra lista denominada tabla de verdad, formando una matriz. La matriz es guardada una vez que se cumplen las iteraciones y también es enviada para que sea mostrada en interfaz.
+
+## Encapsular el Circuito
+Para encapsular el circuito, antes se debe de calcular la tabla de verdad, ya que sin esto, el circuito no tiene sentido. 
+Una vez que la función de guardar comienza, se crea una nueva instancia de la clase "nuevaCompuerta" en la cual se le asigna la tabla de verdad, el número de entradas y el número de salidas, estos datos tomados de la instancia "ejecutar".
+
+Una vez realizado este paso la función se encarga de limpiar la zona de ejecución, reiniciar la instancia de ejecución y añade la nueva compuerta a la paleta de compuertas.
+
+* Nota: la instancia de ejecución es la que contiene todos los datos necesarios para la creación del nuevo circuito.
