@@ -15,4 +15,11 @@ A la hora de realizar una conexión de cualquier tipo y también a la hora de ha
 
 En el momento de establecer una conexión, la compuerta que tomará de referencia una salida se guardará en una lista de observadores, y la entrada de dicha compuerta que es dependiente de la salida, se guardará en otra lista. Si un interruptor o una compuerta tiene un cambio en su salida, notificará a los observadores. Por cada observador actualizará su entrada dependiente y lo hará calcular su salida nuevamente. 
 
-## 
+## Cálculo de la tabla de verdad
+Este se puede considerar como un algoritmo complejo o que está compuesta por muchas funciones, situación similar a la que se mencionó con el primer algoritmos explicado.
+
+Para comenzar con el cálculo se crea una lista cuya largo es la cantidad de entradas asociadas a un interruptor. En esa lista inicialmente todos sus elementos son true. Esta lista se va a ir modificando según el número de iteraciones, pero esto se retomará más adelante.
+
+Posterior a esta parte, de la lista se tomarán las compuerta que están asociadas a un interruptor, para así poder trabajar únicamente con ellas, ya que las demás no son necesaria para este proceso. Una vez que se tiene las compuertas correspondientes estás son añadidas a una lista y son enviadas a la función que realiza el cálculo de las tabla.
+
+Para realizar el cálculo de la tabla se debe de realizar 2^n iteraciones, en donde n es el numero de entradas.
