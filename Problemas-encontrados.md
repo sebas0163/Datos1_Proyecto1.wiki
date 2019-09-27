@@ -8,4 +8,15 @@ Para solucionar el problema se optó en crear instancias de la clase linea de Ja
 El problema encontrado en este caso es que a la hora de cambiar un valor a una entrada, las salidas del circuito no se modificaban lo cual hacia que el cálculo fuera erróneo. La solución a este problema fue hacer uso del patrón Observer, donde por cada cambio en una entrada se envía una notificación a todas las compuertas dependientes.
 
 ### Solucionar el operar Inmediato
-A la hora de hacer una conexión  
+A la hora de asociar una linea a una compuerta esta lanzaba un error, debido a que tomaba la salida de la compuerta asociada en el momento, la cual no existía ya que el no había operado aún. La solución fue crear un método probar que asigne las conexiones hasta que se le indique.
+
+### Error al hacer una conexión después de eliminar una compuerta
+Cuando se eliminaba una compuerta, si se quería hacer una nueva conexión con una nueva compuerta, esto resultaba imposible y que el programa no lo permitía. La solución fue crear un indice que se reiniciara cuando la compuerta era borrada, así todas las compuertas dependientes a esta, pudieran volver a conectarse con otras.
+
+### Modificar el método operar de las compuertas XOR y NXOR
+Error al calcular la tabla de verdad de cada compuerta.
+
+# Problemas no solucionados
+
+### Error al borrar una compuerta después de probar el circuito
+Posterior de que se realiza una prueba es imposible borrar una compuerta del circuito, si es posible eliminar todas, pero una sola, resulta imposible.
