@@ -1,10 +1,18 @@
 A continuación se presentará una breve descripción de los algoritmos más importantes en la implementación del editor de circuitos.
 
-## Establecimiento de conexiones
+## Establecimiento de Conexiones
 Este algoritmo una serie de funciones que permite la conexión y su función principal se divide en dos: la conexión interruptor-compuerta y conexión compuerta-compuerta. Para poder ejecutar la conexión interruptor-compuerta, se debe identificar cual interruptor de la lista de interruptores se está seleccionando y hacia que compuerta se desea establecer la conexión. Esto se desarrolla mediante los eventos del mouse, en donde se toma la el interruptor cuando se hace clic en él, toma la posición de donde se libera y verifica a que compuerta pertenece es posición para así tomarla y tenerla de referencia para los pasos posteriores.
 
 Una vez finalizada esta parte todos los datos se guardan en la linea creada. A la hora de probar el circuito, se recorre la lista que contiene las lineas, por cada linea se toman los datos del interruptor y de la compuerta, estos son enviados a una función que va a tomar a la compuerta y le va a asociar a una de sus entradas el valor del interruptor. También en esta parte entra en juego el patrón de diseño, pero esto se explicará más adelante.
 
 Para el segundo tipo de conexión el funcionamiento es muy similar, con la diferencia de que el objeto del que se tomara la salida es una compuerta y se buscará en otro tipo de lista, la cual sería la lista de compuertas, pero fuera de eso todo el funcionamiento es igual.
 
-## Calculo del Circuito
+## Cálculo del Circuito
+Para la ejecución de este algoritmo se parte del hecho de que las listas se encuentran ordenadas y alineadas. Entonces se tiene que parte en primera instancia del la lista de lineas que posee los datos de las conexiones interruptor-compuerta, en donde asigna a las entradas de la compuerta con el valor del interruptor (como ya se había mencionado anteriormente). Posterior a esto, en cuanto una compuerta tiene todas sus entradas asignadas pasa a operar y calcular sus salidas según su tabla de verdad. Esto ocurre con todas las compuertas, por lo que es muy importante que todas las compuertas cuenten con sus entradas asignadas para poder ejecutar el cálculo.
+
+## Patrón de Diseño Observer
+A la hora de realizar una conexión de cualquier tipo y también a la hora de hacer el cálculo de las salidas del circuito, este patrón entra en juego. El funcionamiento de este algoritmo se implementa para cada compuerta y cada interruptor.
+
+En el momento de establecer una conexión, la compuerta que tomará de referencia una salida se guardará en una lista de observadores, y la entrada de dicha compuerta que es dependiente de la salida, se guardará en otra lista. Si un interruptor o una compuerta tiene un cambio en su salida, notificará a los observadores. Por cada observador actualizará su entrada dependiente y lo hará calcular su salida nuevamente. 
+
+## 
